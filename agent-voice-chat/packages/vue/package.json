@@ -39,7 +39,7 @@
     "vite": "^6.4.4",
     "vite-plugin-dts": "^5.1.2",
     "vue": "^3.4.0",
-    "vue-tsc": "^2.0.0"
+    "vue-tsc": "^3.3.14"
   },
   "sideEffects": false,
   "license": "UNLICENSED",
