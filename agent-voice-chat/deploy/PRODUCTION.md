@@ -112,6 +112,10 @@ docker compose logs -f app
 
 # Test health endpoint
 curl https://yourdomain.com/api/health
+
+# Confirm TLS 1.3 negotiates hybrid post-quantum key exchange
+# (needs an OpenSSL 3.5+ client; expect "Negotiated TLS1.3 group: X25519MLKEM768")
+echo | openssl s_client -connect yourdomain.com:443 2>/dev/null | grep "Negotiated TLS1.3 group"
 ```
 
 ---
@@ -123,6 +127,7 @@ curl https://yourdomain.com/api/health
 - [ ] `NODE_ENV=production` is set
 - [ ] All API keys are rotated from any dev/staging environments
 - [ ] SSL certificate is valid and auto-renewing
+- [ ] TLS 1.3 negotiates `X25519MLKEM768` (step 6), not a classical-only group
 - [ ] Firewall allows only ports 80, 443 (and 22 for SSH)
 - [ ] Container runs as non-root user (enforced by Dockerfile)
 - [ ] Memory and knowledge volumes are backed up regularly
