@@ -74,16 +74,16 @@ vi.mock('xspace-agent', () => ({
   AgentRepository: vi.fn(),
   AgentVersionRepository: vi.fn(),
   AgentDeploymentRepository: vi.fn(),
-  AuditRepository: vi.fn(() => ({
-    log: vi.fn(async () => {}),
-  })),
+  AuditRepository: vi.fn(function () {
+    return { log: vi.fn(async () => {}) }
+  }),
   // src/routes/deployments.ts imports CICDService from the package root, not
   // from the xspace-agent/cicd sub-path, so the root mock has to provide it.
-  CICDService: vi.fn(() => mockCicd),
+  CICDService: vi.fn(function () { return mockCicd }),
 }))
 
 vi.mock('xspace-agent/cicd', () => ({
-  CICDService: vi.fn(() => mockCicd),
+  CICDService: vi.fn(function () { return mockCicd }),
 }))
 
 // Mock authorize middleware to pass through (tenant is injected by test-app)

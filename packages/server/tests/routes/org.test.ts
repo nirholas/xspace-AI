@@ -118,13 +118,13 @@ const mockUserRepo = {
 // ---------------------------------------------------------------------------
 
 vi.mock('xspace-agent', () => ({
-  OrganizationRepository: vi.fn(() => mockOrgRepo),
-  MemberRepository: vi.fn(() => mockMemberRepo),
-  CustomRoleRepository: vi.fn(() => mockCustomRoleRepo),
-  InvitationRepository: vi.fn(() => mockInvitationRepo),
-  TeamRepository: vi.fn(() => mockTeamRepo),
-  AuditRepository: vi.fn(() => mockAuditRepo),
-  UserRepository: vi.fn(() => mockUserRepo),
+  OrganizationRepository: vi.fn(function () { return mockOrgRepo }),
+  MemberRepository: vi.fn(function () { return mockMemberRepo }),
+  CustomRoleRepository: vi.fn(function () { return mockCustomRoleRepo }),
+  InvitationRepository: vi.fn(function () { return mockInvitationRepo }),
+  TeamRepository: vi.fn(function () { return mockTeamRepo }),
+  AuditRepository: vi.fn(function () { return mockAuditRepo }),
+  UserRepository: vi.fn(function () { return mockUserRepo }),
   // src/routes/org.ts imports the RBAC helpers from the 'xspace-agent' package
   // root, so they have to be mocked here. Mocking only the
   // xspace-agent/rbac/permissions sub-path leaves ROLES undefined in the route,
