@@ -1,0 +1,573 @@
+{
+  "source": "@solana/spl-token@0.4.15, legacy TOKEN_PROGRAM_ID, generated once; the repo does not depend on it",
+  "cases": [
+    {
+      "mint": "AEFQCtjuv83LJX5PVdqGv7BHTSoXqiUYLqsF8PvNxrLa",
+      "owner": "3Wga6r7yBhshmEnNwTScK1GsAyE5ZkoV6TiheQAhEs6D",
+      "payer": "92vBXvpoy6Vh5z5dtQR71ee8wseDY3idM8TByDztC6v1",
+      "source": "98CVuY864QerdpfAB5pi9YahmTNf2xwaKwtYcLQHdBi4",
+      "ata": "ByqbHgQ3cCh7hszVmgaQDi7yLdXA69zeC8F4Lhp38jpN",
+      "amount": "0",
+      "decimals": 0,
+      "createAta": {
+        "programId": "ATokenGPvbdGVxr1b2hvZbsiqW5xWH25efTNsLJA8knL",
+        "data": "",
+        "keys": [
+          [
+            "92vBXvpoy6Vh5z5dtQR71ee8wseDY3idM8TByDztC6v1",
+            true,
+            true
+          ],
+          [
+            "ByqbHgQ3cCh7hszVmgaQDi7yLdXA69zeC8F4Lhp38jpN",
+            false,
+            true
+          ],
+          [
+            "3Wga6r7yBhshmEnNwTScK1GsAyE5ZkoV6TiheQAhEs6D",
+            false,
+            false
+          ],
+          [
+            "AEFQCtjuv83LJX5PVdqGv7BHTSoXqiUYLqsF8PvNxrLa",
+            false,
+            false
+          ],
+          [
+            "11111111111111111111111111111111",
+            false,
+            false
+          ],
+          [
+            "TokenkegQfeZyiNwAJbNbGKPFXCWuBvf9Ss623VQ5DA",
+            false,
+            false
+          ]
+        ]
+      },
+      "transferChecked": {
+        "programId": "TokenkegQfeZyiNwAJbNbGKPFXCWuBvf9Ss623VQ5DA",
+        "data": "0c000000000000000000",
+        "keys": [
+          [
+            "98CVuY864QerdpfAB5pi9YahmTNf2xwaKwtYcLQHdBi4",
+            false,
+            true
+          ],
+          [
+            "AEFQCtjuv83LJX5PVdqGv7BHTSoXqiUYLqsF8PvNxrLa",
+            false,
+            false
+          ],
+          [
+            "ByqbHgQ3cCh7hszVmgaQDi7yLdXA69zeC8F4Lhp38jpN",
+            false,
+            true
+          ],
+          [
+            "92vBXvpoy6Vh5z5dtQR71ee8wseDY3idM8TByDztC6v1",
+            true,
+            false
+          ]
+        ]
+      }
+    },
+    {
+      "mint": "C9cAPKjWG8dsujybrn6LhXnTxAx3Y6Z9HVtrfQ1Cn8Hy",
+      "owner": "2SKNEcAnVCiKtFwWhYvj3QjSLepR4eh8rDpHab3xPtRD",
+      "payer": "2px6evghbW9ZYnFYkVzDMSuhg2u7JVV72oqVoJfiyCfY",
+      "source": "AQzq1A6xSbD5PeorWAeDyPyrxmaNhVcexJSvkXtQZrpX",
+      "ata": "9xJzi8AAZwH6Uy5P5PdE4Cx6bNpqaQejhrqg5VfCM34C",
+      "amount": "1",
+      "decimals": 6,
+      "createAta": {
+        "programId": "ATokenGPvbdGVxr1b2hvZbsiqW5xWH25efTNsLJA8knL",
+        "data": "",
+        "keys": [
+          [
+            "2px6evghbW9ZYnFYkVzDMSuhg2u7JVV72oqVoJfiyCfY",
+            true,
+            true
+          ],
+          [
+            "9xJzi8AAZwH6Uy5P5PdE4Cx6bNpqaQejhrqg5VfCM34C",
+            false,
+            true
+          ],
+          [
+            "2SKNEcAnVCiKtFwWhYvj3QjSLepR4eh8rDpHab3xPtRD",
+            false,
+            false
+          ],
+          [
+            "C9cAPKjWG8dsujybrn6LhXnTxAx3Y6Z9HVtrfQ1Cn8Hy",
+            false,
+            false
+          ],
+          [
+            "11111111111111111111111111111111",
+            false,
+            false
+          ],
+          [
+            "TokenkegQfeZyiNwAJbNbGKPFXCWuBvf9Ss623VQ5DA",
+            false,
+            false
+          ]
+        ]
+      },
+      "transferChecked": {
+        "programId": "TokenkegQfeZyiNwAJbNbGKPFXCWuBvf9Ss623VQ5DA",
+        "data": "0c010000000000000006",
+        "keys": [
+          [
+            "AQzq1A6xSbD5PeorWAeDyPyrxmaNhVcexJSvkXtQZrpX",
+            false,
+            true
+          ],
+          [
+            "C9cAPKjWG8dsujybrn6LhXnTxAx3Y6Z9HVtrfQ1Cn8Hy",
+            false,
+            false
+          ],
+          [
+            "9xJzi8AAZwH6Uy5P5PdE4Cx6bNpqaQejhrqg5VfCM34C",
+            false,
+            true
+          ],
+          [
+            "2px6evghbW9ZYnFYkVzDMSuhg2u7JVV72oqVoJfiyCfY",
+            true,
+            false
+          ]
+        ]
+      }
+    },
+    {
+      "mint": "F8vsfPTWA8ZsibyQHwRubvgn4MwZhFKdyjTTQ96KB6ay",
+      "owner": "8czYjmTuzoZEBC5dXDExuUrKMzHei6uwij6WmMnWoW4o",
+      "payer": "B5JQJEkn5qjCg3NBvhp3eRYapZvHdYv54GGQtYuFiHw8",
+      "source": "4kQqziLW9noa2ajZg1PWDxNL3WpAgkGeNMGZ9Fmv8U37",
+      "ata": "63yo2N4fkkTVfptfCSxKwaarmQEuFTz9BkQXDRv674md",
+      "amount": "1234567",
+      "decimals": 9,
+      "createAta": {
+        "programId": "ATokenGPvbdGVxr1b2hvZbsiqW5xWH25efTNsLJA8knL",
+        "data": "",
+        "keys": [
+          [
+            "B5JQJEkn5qjCg3NBvhp3eRYapZvHdYv54GGQtYuFiHw8",
+            true,
+            true
+          ],
+          [
+            "63yo2N4fkkTVfptfCSxKwaarmQEuFTz9BkQXDRv674md",
+            false,
+            true
+          ],
+          [
+            "8czYjmTuzoZEBC5dXDExuUrKMzHei6uwij6WmMnWoW4o",
+            false,
+            false
+          ],
+          [
+            "F8vsfPTWA8ZsibyQHwRubvgn4MwZhFKdyjTTQ96KB6ay",
+            false,
+            false
+          ],
+          [
+            "11111111111111111111111111111111",
+            false,
+            false
+          ],
+          [
+            "TokenkegQfeZyiNwAJbNbGKPFXCWuBvf9Ss623VQ5DA",
+            false,
+            false
+          ]
+        ]
+      },
+      "transferChecked": {
+        "programId": "TokenkegQfeZyiNwAJbNbGKPFXCWuBvf9Ss623VQ5DA",
+        "data": "0c87d612000000000009",
+        "keys": [
+          [
+            "4kQqziLW9noa2ajZg1PWDxNL3WpAgkGeNMGZ9Fmv8U37",
+            false,
+            true
+          ],
+          [
+            "F8vsfPTWA8ZsibyQHwRubvgn4MwZhFKdyjTTQ96KB6ay",
+            false,
+            false
+          ],
+          [
+            "63yo2N4fkkTVfptfCSxKwaarmQEuFTz9BkQXDRv674md",
+            false,
+            true
+          ],
+          [
+            "B5JQJEkn5qjCg3NBvhp3eRYapZvHdYv54GGQtYuFiHw8",
+            true,
+            false
+          ]
+        ]
+      }
+    },
+    {
+      "mint": "5WkEHzkWSKnQ3nSobYX4xMFd4KUX7J2Ko73Ez6W9jpB2",
+      "owner": "HHjc7SV8L1DfEywQm2kCWByEhy6SzFMThdaienMEUaFf",
+      "payer": "B7sVHVF5rpFQZ4qhKDEZrWPjkJyAaCrs8s9V6Qk14nSk",
+      "source": "GVeXm3EzmW2689NWkitW51JfMLCg9sByVfBn9uohSPza",
+      "ata": "9BULDFwcjLHNPkMzdfArfX7r78aFWsng2US3vAPhtUf1",
+      "amount": "4294967296",
+      "decimals": 18,
+      "createAta": {
+        "programId": "ATokenGPvbdGVxr1b2hvZbsiqW5xWH25efTNsLJA8knL",
+        "data": "",
+        "keys": [
+          [
+            "B7sVHVF5rpFQZ4qhKDEZrWPjkJyAaCrs8s9V6Qk14nSk",
+            true,
+            true
+          ],
+          [
+            "9BULDFwcjLHNPkMzdfArfX7r78aFWsng2US3vAPhtUf1",
+            false,
+            true
+          ],
+          [
+            "HHjc7SV8L1DfEywQm2kCWByEhy6SzFMThdaienMEUaFf",
+            false,
+            false
+          ],
+          [
+            "5WkEHzkWSKnQ3nSobYX4xMFd4KUX7J2Ko73Ez6W9jpB2",
+            false,
+            false
+          ],
+          [
+            "11111111111111111111111111111111",
+            false,
+            false
+          ],
+          [
+            "TokenkegQfeZyiNwAJbNbGKPFXCWuBvf9Ss623VQ5DA",
+            false,
+            false
+          ]
+        ]
+      },
+      "transferChecked": {
+        "programId": "TokenkegQfeZyiNwAJbNbGKPFXCWuBvf9Ss623VQ5DA",
+        "data": "0c000000000100000012",
+        "keys": [
+          [
+            "GVeXm3EzmW2689NWkitW51JfMLCg9sByVfBn9uohSPza",
+            false,
+            true
+          ],
+          [
+            "5WkEHzkWSKnQ3nSobYX4xMFd4KUX7J2Ko73Ez6W9jpB2",
+            false,
+            false
+          ],
+          [
+            "9BULDFwcjLHNPkMzdfArfX7r78aFWsng2US3vAPhtUf1",
+            false,
+            true
+          ],
+          [
+            "B7sVHVF5rpFQZ4qhKDEZrWPjkJyAaCrs8s9V6Qk14nSk",
+            true,
+            false
+          ]
+        ]
+      }
+    },
+    {
+      "mint": "2e6gbCncmLWiMSXU7CN5sEZQ6C77bgUZ6XHhxMeNfAqw",
+      "owner": "1KsF3tZjgA5TgU9GkvjRECmUfUDkqo1YqeMf5PFAkjH",
+      "payer": "73bdpFiiu1gredR6rDVsc4kd2oPSomp7LxfXabrEzXu6",
+      "source": "96wNkoWYoKTBAw6AYuPkksLQj5KJoUcfqSmjRHr87UvE",
+      "ata": "EewVd7cUtoiHrGLAooxPm9SL2uA2JD5AKBZ2aokFo7sc",
+      "amount": "9007199254740993",
+      "decimals": 255,
+      "createAta": {
+        "programId": "ATokenGPvbdGVxr1b2hvZbsiqW5xWH25efTNsLJA8knL",
+        "data": "",
+        "keys": [
+          [
+            "73bdpFiiu1gredR6rDVsc4kd2oPSomp7LxfXabrEzXu6",
+            true,
+            true
+          ],
+          [
+            "EewVd7cUtoiHrGLAooxPm9SL2uA2JD5AKBZ2aokFo7sc",
+            false,
+            true
+          ],
+          [
+            "1KsF3tZjgA5TgU9GkvjRECmUfUDkqo1YqeMf5PFAkjH",
+            false,
+            false
+          ],
+          [
+            "2e6gbCncmLWiMSXU7CN5sEZQ6C77bgUZ6XHhxMeNfAqw",
+            false,
+            false
+          ],
+          [
+            "11111111111111111111111111111111",
+            false,
+            false
+          ],
+          [
+            "TokenkegQfeZyiNwAJbNbGKPFXCWuBvf9Ss623VQ5DA",
+            false,
+            false
+          ]
+        ]
+      },
+      "transferChecked": {
+        "programId": "TokenkegQfeZyiNwAJbNbGKPFXCWuBvf9Ss623VQ5DA",
+        "data": "0c0100000000002000ff",
+        "keys": [
+          [
+            "96wNkoWYoKTBAw6AYuPkksLQj5KJoUcfqSmjRHr87UvE",
+            false,
+            true
+          ],
+          [
+            "2e6gbCncmLWiMSXU7CN5sEZQ6C77bgUZ6XHhxMeNfAqw",
+            false,
+            false
+          ],
+          [
+            "EewVd7cUtoiHrGLAooxPm9SL2uA2JD5AKBZ2aokFo7sc",
+            false,
+            true
+          ],
+          [
+            "73bdpFiiu1gredR6rDVsc4kd2oPSomp7LxfXabrEzXu6",
+            true,
+            false
+          ]
+        ]
+      }
+    },
+    {
+      "mint": "3NqXv5njfCen4s2F39FV6rDAC2L1Dbea4BevkcZKz1TU",
+      "owner": "5qhsxsKCtnFL6LJZgSExcFaHHSLvYachjtVjj7wNVR89",
+      "payer": "6gXwmwfcfrhfX3hUYnArdqheZpuMs9KpW7DE2hvQtStR",
+      "source": "Bqnrp1feTy449AGsxyDsgSov3txdDPBvPfkB77KPiryd",
+      "ata": "EEcPvYUyBoF2LkGLeorfvKyMXyMWtMJFSmrLGz1Y4hfY",
+      "amount": "18446744073709551615",
+      "decimals": 0,
+      "createAta": {
+        "programId": "ATokenGPvbdGVxr1b2hvZbsiqW5xWH25efTNsLJA8knL",
+        "data": "",
+        "keys": [
+          [
+            "6gXwmwfcfrhfX3hUYnArdqheZpuMs9KpW7DE2hvQtStR",
+            true,
+            true
+          ],
+          [
+            "EEcPvYUyBoF2LkGLeorfvKyMXyMWtMJFSmrLGz1Y4hfY",
+            false,
+            true
+          ],
+          [
+            "5qhsxsKCtnFL6LJZgSExcFaHHSLvYachjtVjj7wNVR89",
+            false,
+            false
+          ],
+          [
+            "3NqXv5njfCen4s2F39FV6rDAC2L1Dbea4BevkcZKz1TU",
+            false,
+            false
+          ],
+          [
+            "11111111111111111111111111111111",
+            false,
+            false
+          ],
+          [
+            "TokenkegQfeZyiNwAJbNbGKPFXCWuBvf9Ss623VQ5DA",
+            false,
+            false
+          ]
+        ]
+      },
+      "transferChecked": {
+        "programId": "TokenkegQfeZyiNwAJbNbGKPFXCWuBvf9Ss623VQ5DA",
+        "data": "0cffffffffffffffff00",
+        "keys": [
+          [
+            "Bqnrp1feTy449AGsxyDsgSov3txdDPBvPfkB77KPiryd",
+            false,
+            true
+          ],
+          [
+            "3NqXv5njfCen4s2F39FV6rDAC2L1Dbea4BevkcZKz1TU",
+            false,
+            false
+          ],
+          [
+            "EEcPvYUyBoF2LkGLeorfvKyMXyMWtMJFSmrLGz1Y4hfY",
+            false,
+            true
+          ],
+          [
+            "6gXwmwfcfrhfX3hUYnArdqheZpuMs9KpW7DE2hvQtStR",
+            true,
+            false
+          ]
+        ]
+      }
+    },
+    {
+      "mint": "7pBcDoV8AUMSZVEbkrKLoSTPzGurwJA9QwgYBzpEQ5DR",
+      "owner": "HVMZbRJPFWYXri7R3PW7yGSC2VhaiYq4dDGRq3guFBEs",
+      "payer": "BKavtaHxWHvhDs21sPgVgKeTn7V72iVKSNMcJ6zhW6BK",
+      "source": "7GBMB6tSG2CbyABNRMd1A1fptr8Z4aDa1Eh3Sr9npSyH",
+      "ata": "DCVSvhbajKqZq3cgDTRSUeFpjdX7RD6oyVdeuxo8VWcB",
+      "amount": "0",
+      "decimals": 6,
+      "createAta": {
+        "programId": "ATokenGPvbdGVxr1b2hvZbsiqW5xWH25efTNsLJA8knL",
+        "data": "",
+        "keys": [
+          [
+            "BKavtaHxWHvhDs21sPgVgKeTn7V72iVKSNMcJ6zhW6BK",
+            true,
+            true
+          ],
+          [
+            "DCVSvhbajKqZq3cgDTRSUeFpjdX7RD6oyVdeuxo8VWcB",
+            false,
+            true
+          ],
+          [
+            "HVMZbRJPFWYXri7R3PW7yGSC2VhaiYq4dDGRq3guFBEs",
+            false,
+            false
+          ],
+          [
+            "7pBcDoV8AUMSZVEbkrKLoSTPzGurwJA9QwgYBzpEQ5DR",
+            false,
+            false
+          ],
+          [
+            "11111111111111111111111111111111",
+            false,
+            false
+          ],
+          [
+            "TokenkegQfeZyiNwAJbNbGKPFXCWuBvf9Ss623VQ5DA",
+            false,
+            false
+          ]
+        ]
+      },
+      "transferChecked": {
+        "programId": "TokenkegQfeZyiNwAJbNbGKPFXCWuBvf9Ss623VQ5DA",
+        "data": "0c000000000000000006",
+        "keys": [
+          [
+            "7GBMB6tSG2CbyABNRMd1A1fptr8Z4aDa1Eh3Sr9npSyH",
+            false,
+            true
+          ],
+          [
+            "7pBcDoV8AUMSZVEbkrKLoSTPzGurwJA9QwgYBzpEQ5DR",
+            false,
+            false
+          ],
+          [
+            "DCVSvhbajKqZq3cgDTRSUeFpjdX7RD6oyVdeuxo8VWcB",
+            false,
+            true
+          ],
+          [
+            "BKavtaHxWHvhDs21sPgVgKeTn7V72iVKSNMcJ6zhW6BK",
+            true,
+            false
+          ]
+        ]
+      }
+    },
+    {
+      "mint": "GxjBaiCBSMs1bYMQimXR3R1gSoum4MyhVX652tE3PVFM",
+      "owner": "BaaF7JeSrfqd6TgpQpt3K5VcRYFagxBMMfZ117ikf9mr",
+      "payer": "EvN8wD5P7QSZ41hE8LQgcVCcihTN9Y4295wuFJJX8aKV",
+      "source": "8XCVkUVNv6QeKFxLepdaqF669Y6tHPZDsgYba5HUwGzm",
+      "ata": "36pbTH3Uf2Q5rvznf2c1iKr1vnxN5SpMTnAfMd77nswJ",
+      "amount": "1",
+      "decimals": 9,
+      "createAta": {
+        "programId": "ATokenGPvbdGVxr1b2hvZbsiqW5xWH25efTNsLJA8knL",
+        "data": "",
+        "keys": [
+          [
+            "EvN8wD5P7QSZ41hE8LQgcVCcihTN9Y4295wuFJJX8aKV",
+            true,
+            true
+          ],
+          [
+            "36pbTH3Uf2Q5rvznf2c1iKr1vnxN5SpMTnAfMd77nswJ",
+            false,
+            true
+          ],
+          [
+            "BaaF7JeSrfqd6TgpQpt3K5VcRYFagxBMMfZ117ikf9mr",
+            false,
+            false
+          ],
+          [
+            "GxjBaiCBSMs1bYMQimXR3R1gSoum4MyhVX652tE3PVFM",
+            false,
+            false
+          ],
+          [
+            "11111111111111111111111111111111",
+            false,
+            false
+          ],
+          [
+            "TokenkegQfeZyiNwAJbNbGKPFXCWuBvf9Ss623VQ5DA",
+            false,
+            false
+          ]
+        ]
+      },
+      "transferChecked": {
+        "programId": "TokenkegQfeZyiNwAJbNbGKPFXCWuBvf9Ss623VQ5DA",
+        "data": "0c010000000000000009",
+        "keys": [
+          [
+            "8XCVkUVNv6QeKFxLepdaqF669Y6tHPZDsgYba5HUwGzm",
+            false,
+            true
+          ],
+          [
+            "GxjBaiCBSMs1bYMQimXR3R1gSoum4MyhVX652tE3PVFM",
+            false,
+            false
+          ],
+          [
+            "36pbTH3Uf2Q5rvznf2c1iKr1vnxN5SpMTnAfMd77nswJ",
+            false,
+            true
+          ],
+          [
+            "EvN8wD5P7QSZ41hE8LQgcVCcihTN9Y4295wuFJJX8aKV",
+            true,
+            false
+          ]
+        ]
+      }
+    }
+  ]
+}

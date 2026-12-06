@@ -19,7 +19,8 @@
   "scripts": {
     "build": "tsc",
     "dev": "tsc --watch",
-    "clean": "rm -rf dist"
+    "clean": "rm -rf dist",
+    "test": "vitest run"
   },
   "license": "UNLICENSED",
   "sideEffects": false,
@@ -29,6 +30,7 @@
   },
   "devDependencies": {
     "@types/node": "^20.19.43",
-    "typescript": "^5.9.3"
+    "typescript": "^5.9.3",
+    "vitest": "^4.1.12"
   }
 }
