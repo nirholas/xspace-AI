@@ -129,7 +129,6 @@
     "deepmerge": "file:vendor/deepmerge"
   },
   "overrides": {
-    "glob@^7": "^14.0.6",
     "glob@>=9.0.0 <=14.0.1": "^14.0.6",
     "zod@<4.6.6": "^4.6.6",
     "basic-ftp@<=6.2.0": "^6.2.1",
