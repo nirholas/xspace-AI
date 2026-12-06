@@ -15,7 +15,7 @@ In the `three.ws` repo:
 ```bash
 pnpm add @xspace/web-client
 # peer deps the SDK relies on (already transitive but listed for clarity):
-# @solana/web3.js  @solana/spl-token  socket.io-client
+# @solana/web3.js  socket.io-client
 ```
 
 If you're publishing to npm later, set the package's `apiUrl` config to your

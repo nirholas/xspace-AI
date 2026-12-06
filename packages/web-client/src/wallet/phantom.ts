@@ -11,8 +11,7 @@ import {
   createAssociatedTokenAccountInstruction,
   createTransferCheckedInstruction,
   getAssociatedTokenAddress,
-  TOKEN_PROGRAM_ID,
-} from '@solana/spl-token'
+} from './spl'
 
 import type {
   Network,
@@ -120,8 +119,6 @@ export class PhantomAdapter implements WalletAdapter {
         payer,
         amount,
         decimals,
-        [],
-        TOKEN_PROGRAM_ID,
       ),
     )
 
