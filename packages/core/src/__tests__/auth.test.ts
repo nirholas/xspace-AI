@@ -228,10 +228,29 @@ describe('Crypto Utilities', () => {
       expect(() => decrypt('not-valid')).toThrow('Invalid ciphertext format')
     })
 
+    // Flip every bit of the first byte so the result always differs from the input
+    // (overwriting it with a fixed value is a no-op when the byte already has that value).
+    const flipFirstByte = (hex: string) =>
+      (parseInt(hex.substring(0, 2), 16) ^ 0xff).toString(16).padStart(2, '0') + hex.substring(2)
+
     it('should throw on tampered ciphertext', () => {
       const ciphertext = encrypt('secret')
       const parts = ciphertext.split(':')
-      parts[2] = 'ff' + parts[2].substring(2) // Tamper with encrypted data
+      parts[2] = flipFirstByte(parts[2]) // Tamper with encrypted data
+      expect(() => decrypt(parts.join(':'))).toThrow()
+    })
+
+    it('should throw on tampered ciphertext whose first byte is 0xff', () => {
+      let ciphertext = encrypt('secret')
+      while (!ciphertext.split(':')[2].startsWith('ff')) ciphertext = encrypt('secret')
+      const parts = ciphertext.split(':')
+      parts[2] = flipFirstByte(parts[2])
+      expect(() => decrypt(parts.join(':'))).toThrow()
+    })
+
+    it('should throw on tampered auth tag', () => {
+      const parts = encrypt('secret').split(':')
+      parts[1] = flipFirstByte(parts[1])
       expect(() => decrypt(parts.join(':'))).toThrow()
     })
 

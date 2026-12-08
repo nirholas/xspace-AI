@@ -27,7 +27,7 @@ function getEncryptionKey(): Buffer {
   return createHash('sha256').update(key).digest()
 }
 
-/** Encrypt a string using AES-256-GCM. Returns base64-encoded ciphertext. */
+/** Encrypt a string using AES-256-GCM. Returns hex-encoded `iv:tag:ciphertext`. */
 export function encrypt(plaintext: string): string {
   const key = getEncryptionKey()
   const iv = randomBytes(IV_LENGTH)
