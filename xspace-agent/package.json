@@ -39,7 +39,7 @@
     "deepmerge": "file:vendor/deepmerge"
   },
   "engines": {
-    "node": ">=20.0.0"
+    "node": "^22.20.0 || >=24.5.0"
   },
   "overrides": {
     "@anthropic-ai/sdk@>=0.79.0 <0.91.1": "^0.91.1",
