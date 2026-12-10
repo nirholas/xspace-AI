@@ -4,14 +4,17 @@ Operating notes for AI coding agents (Claude Code, Codex, Cursor, Copilot and ot
 
 ## What this repository is
 
-TypeScript SDK and CLI for building AI agents that autonomously join, listen, and speak in X/Twitter Spaces. Supports multiple LLM providers (OpenAI, Claude, Groq), speech-to-text (Whisper, Deepgram), text-to-speech (ElevenLabs, OpenAI), multi-agent coordination, middleware pipelines, and a real-time admin dashboard. No Twitter API approval needed
+TypeScript SDK and CLI for AI agents that join, listen and speak in X (Twitter) Spaces. LLMs: OpenAI, Claude, Groq, Gemini or custom. Speech-to-text: OpenAI, Groq, Google, Gemini. Text-to-speech: ElevenLabs, OpenAI, Groq, Google, Gemini, browser. Multi-agent teams, middleware plugins and an admin dashboard. No X API approval needed.
 
 - Homepage: https://nirholas.github.io/xspace-AI/
 - Source: https://github.com/nirholas/xspace-AI
 - Primary language: TypeScript
-- License: Other (see the LICENSE file)
+- License: proprietary, all rights reserved (see the LICENSE file); GitHub reports it as "Other"
+- npm: `xspace-agent` 0.2.0 and `create-xspace-agent` 0.1.0 are published; `@xspace/cli`, `@xspace/server`, `@xspace/widget` and `@xspace/web-client` are not
 
 ## Repository layout
+
+Workspace packages (pnpm, `pnpm-workspace.yaml`): `packages/core` (`xspace-agent` SDK), `packages/server` (admin server), `packages/cli` (`@xspace/cli`), `packages/widget`, `packages/web-client`, `packages/create-xspace-agent`. `src/` is the legacy server (`npm run dev:legacy`), `agent-voice-chat/` is a standalone app with its own `package.json`. Node 22.20 or newer (24.5+ also works).
 
 - `agent-voice-chat/`
 - `automation/`
@@ -34,7 +37,7 @@ TypeScript SDK and CLI for building AI agents that autonomously join, listen, an
 - `package.json`
 - `Dockerfile`
 
-Tests live in `tests/`. Add or update a test next to the code you change.
+Tests: `pnpm test` runs the `packages/core` vitest suite; `pnpm test:server` runs the root server tests; top-level integration and load tests live in `tests/`. Add or update a test next to the code you change.
 
 ## Setup
 

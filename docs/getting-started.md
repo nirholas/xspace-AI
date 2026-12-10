@@ -1,23 +1,31 @@
 # Getting started with xspace-AI
 
-AI agents that join, listen, and speak in X/Twitter Spaces — TypeScript SDK plus server, dashboard, and voice pipeline.
+xspace-AI is a TypeScript SDK and CLI for AI agents that join, listen and speak in X (Twitter) Spaces.
 
-## Install
+## Install the SDK
+
+Requires Node.js 22.20 or newer.
 
 ```bash
-npm install
+npm install xspace-agent
+npm create xspace-agent@latest   # or scaffold a new project
 ```
 
-## Verify the install
+Set `X_AUTH_TOKEN` and `X_CT0` (the `auth_token` and `ct0` cookies from a logged-in x.com session, see [COOKIES](./COOKIES.md)) and one LLM key such as `OPENAI_API_KEY`, then follow the Quick Start in the [README](https://github.com/nirholas/xspace-AI#quick-start).
 
-Clone the repository and run its checks to confirm everything works on your machine:
+## Work on the repository
+
+The CLI and the admin server are not on npm, so run them from a clone:
 
 ```bash
 git clone https://github.com/nirholas/xspace-AI.git
 cd xspace-AI
+pnpm install
+pnpm build
+node packages/cli/bin/xspace-agent join https://x.com/i/spaces/YOUR_SPACE_ID --provider openai
 ```
 
-Available commands:
+Available commands (`pnpm run <name>`):
 
 | Command | Runs |
 |---|---|

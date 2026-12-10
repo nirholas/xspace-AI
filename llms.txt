@@ -1,14 +1,15 @@
 # xspace-AI
 
-> TypeScript SDK and CLI for building AI agents that autonomously join, listen, and speak in X/Twitter Spaces. Supports multiple LLM providers (OpenAI, Claude, Groq), speech-to-text (Whisper, Deepgram), text-to-speech (ElevenLabs, OpenAI), multi-agent coordination, middleware pipelines, and a real-time admin dashboard. No Twitter API approval needed
+> TypeScript SDK and CLI for AI agents that join, listen and speak in X (Twitter) Spaces. LLMs: OpenAI, Claude, Groq, Gemini or custom. Speech-to-text: OpenAI, Groq, Google, Gemini. Text-to-speech: ElevenLabs, OpenAI, Groq, Google, Gemini, browser. Multi-agent teams, middleware plugins and an admin dashboard. No X API approval needed.
 
-xspace-AI is an open-source repository by nirholas, part of the three.ws ecosystem.
+xspace-AI is a proprietary, all-rights-reserved repository by nirholas, part of the three.ws ecosystem. The `xspace-agent` package is on npm.
 
 ## Docs
 
 - [README](https://github.com/nirholas/xspace-AI/blob/HEAD/README.md): install, usage and reference
 - [What is this?](https://github.com/nirholas/xspace-AI/blob/HEAD/README.md#what-is-this)
 - [Features](https://github.com/nirholas/xspace-AI/blob/HEAD/README.md#features)
+- [FAQ](https://github.com/nirholas/xspace-AI/blob/HEAD/README.md#faq)
 - [Requirements](https://github.com/nirholas/xspace-AI/blob/HEAD/README.md#requirements)
 - [Quick Start](https://github.com/nirholas/xspace-AI/blob/HEAD/README.md#quick-start)
 - [Deploy](https://github.com/nirholas/xspace-AI/blob/HEAD/README.md#deploy)
