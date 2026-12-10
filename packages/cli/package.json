@@ -2,6 +2,23 @@
   "name": "@xspace/cli",
   "version": "0.1.0",
   "description": "CLI tool for xspace-agent",
+  "homepage": "https://nirholas.github.io/xspace-AI/",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/nirholas/xspace-AI.git",
+    "directory": "packages/cli"
+  },
+  "bugs": {
+    "url": "https://github.com/nirholas/xspace-AI/issues"
+  },
+  "keywords": [
+    "x-spaces",
+    "twitter-spaces",
+    "cli",
+    "ai-agent",
+    "voice-agent",
+    "llm"
+  ],
   "main": "dist/index.js",
   "types": "dist/index.d.ts",
   "bin": {

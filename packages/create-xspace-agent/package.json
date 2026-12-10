@@ -2,6 +2,15 @@
   "name": "create-xspace-agent",
   "version": "0.1.0",
   "description": "Scaffold a new xspace-agent project",
+  "homepage": "https://nirholas.github.io/xspace-AI/",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/nirholas/xspace-AI.git",
+    "directory": "packages/create-xspace-agent"
+  },
+  "bugs": {
+    "url": "https://github.com/nirholas/xspace-AI/issues"
+  },
   "main": "dist/index.js",
   "types": "dist/index.d.ts",
   "bin": {

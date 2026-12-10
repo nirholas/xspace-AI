@@ -2,6 +2,22 @@
   "name": "@xspace/web-client",
   "version": "0.1.0",
   "description": "Browser SDK for paying micro-USDC questions to a live xspace-agent — Solana (Phantom) + EVM (MetaMask/Coinbase) via x402.",
+  "homepage": "https://nirholas.github.io/xspace-AI/",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/nirholas/xspace-AI.git",
+    "directory": "packages/web-client"
+  },
+  "bugs": {
+    "url": "https://github.com/nirholas/xspace-AI/issues"
+  },
+  "keywords": [
+    "x402",
+    "usdc",
+    "solana",
+    "browser-sdk",
+    "micropayments"
+  ],
   "type": "module",
   "main": "./dist/index.js",
   "module": "./dist/index.js",

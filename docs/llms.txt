@@ -1,0 +1,19 @@
+# xspace-AI
+
+> TypeScript SDK and CLI for AI agents that join, listen and speak in X (Twitter) Spaces. LLMs: OpenAI, Claude, Groq, Gemini or custom. No X API approval needed. The npm package is `xspace-agent`.
+
+## Docs
+
+- [Getting started](https://nirholas.github.io/xspace-AI/getting-started.html)
+- [Providers (LLM, speech-to-text, text-to-speech)](https://nirholas.github.io/xspace-AI/providers.html)
+- [Configuration guide](https://nirholas.github.io/xspace-AI/configuration-guide.html)
+- [X cookie authentication](https://nirholas.github.io/xspace-AI/COOKIES.html)
+- [Docker deployment](https://nirholas.github.io/xspace-AI/docker-deployment.html)
+- [Troubleshooting](https://nirholas.github.io/xspace-AI/troubleshooting.html)
+- [Examples](https://nirholas.github.io/xspace-AI/examples.html)
+
+## Project
+
+- [Source and README with FAQ](https://github.com/nirholas/xspace-AI)
+- [npm: xspace-agent](https://www.npmjs.com/package/xspace-agent)
+- [Issues](https://github.com/nirholas/xspace-AI/issues)

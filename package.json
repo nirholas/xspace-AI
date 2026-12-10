@@ -3,7 +3,19 @@
   "name": "xspace-agent-monorepo",
   "version": "0.1.0",
   "private": true,
-  "description": "AI agents that join, listen, and speak in X/Twitter Spaces — TypeScript SDK plus server, dashboard, and voice pipeline.",
+  "description": "AI agents that join, listen, and speak in X/Twitter Spaces: TypeScript SDK plus server, dashboard, and voice pipeline.",
+  "homepage": "https://nirholas.github.io/xspace-AI/",
+  "keywords": [
+    "x-spaces",
+    "twitter-spaces",
+    "ai-agent",
+    "voice-agent",
+    "typescript",
+    "monorepo",
+    "llm",
+    "text-to-speech",
+    "speech-to-text"
+  ],
   "repository": {
     "type": "git",
     "url": "git+https://github.com/nirholas/xspace-AI.git"

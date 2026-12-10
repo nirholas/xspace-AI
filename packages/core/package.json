@@ -1,7 +1,16 @@
 {
   "name": "xspace-agent",
   "version": "0.2.0",
-  "description": "TypeScript SDK for AI agents in X/Twitter Spaces — join, listen, speak, and respond with LLM-powered bots",
+  "description": "TypeScript SDK for AI agents in X/Twitter Spaces: join, listen, speak, and respond with LLM-powered bots",
+  "homepage": "https://nirholas.github.io/xspace-AI/",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/nirholas/xspace-AI.git",
+    "directory": "packages/core"
+  },
+  "bugs": {
+    "url": "https://github.com/nirholas/xspace-AI/issues"
+  },
   "main": "dist/index.js",
   "types": "dist/index.d.ts",
   "exports": {

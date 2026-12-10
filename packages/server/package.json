@@ -2,6 +2,23 @@
   "name": "@xspace/server",
   "version": "0.1.0",
   "description": "Admin panel and WebSocket API server for xspace-agent",
+  "homepage": "https://nirholas.github.io/xspace-AI/",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/nirholas/xspace-AI.git",
+    "directory": "packages/server"
+  },
+  "bugs": {
+    "url": "https://github.com/nirholas/xspace-AI/issues"
+  },
+  "keywords": [
+    "x-spaces",
+    "twitter-spaces",
+    "admin-panel",
+    "socket-io",
+    "express",
+    "ai-agent"
+  ],
   "main": "dist/index.js",
   "types": "dist/index.d.ts",
   "files": [
