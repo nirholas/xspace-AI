@@ -23,27 +23,27 @@ options:
 
 steps:
   # ── 1. Install dependencies ──────────────────────────────────────────────
-  - name: node:20-slim
+  - name: node:24-slim
     id: install
     entrypoint: npm
     args: [ci, --workspace=packages/core, --workspace=packages/server]
 
   # ── 2. Type check ─────────────────────────────────────────────────────────
-  - name: node:20-slim
+  - name: node:24-slim
     id: typecheck
     entrypoint: npm
     args: [run, typecheck]
     waitFor: [install]
 
   # ── 3. Lint ───────────────────────────────────────────────────────────────
-  - name: node:20-slim
+  - name: node:24-slim
     id: lint
     entrypoint: npm
     args: [run, lint]
     waitFor: [install]
 
   # ── 4. Unit tests ─────────────────────────────────────────────────────────
-  - name: node:20-slim
+  - name: node:24-slim
     id: test
     entrypoint: bash
     args:
@@ -54,7 +54,7 @@ steps:
     waitFor: [install]
 
   # ── 5. Build server ───────────────────────────────────────────────────────
-  - name: node:20-slim
+  - name: node:24-slim
     id: build
     entrypoint: bash
     args:
