@@ -7,6 +7,7 @@
 
 import * as fs from 'fs'
 import * as path from 'path'
+import { randomBytes } from 'crypto'
 import { getLogger } from '../logger'
 import type { Memory, MemoryType, UserProfile } from './types'
 import { EmbeddingClient, searchBySimilarity } from './embeddings'
@@ -99,7 +100,7 @@ export class MemoryStore {
     spaceUrl?: string
   }): Promise<Memory> {
     const memory: Memory = {
-      id: `mem_${Date.now()}_${Math.random().toString(36).slice(2, 8)}`,
+      id: `mem_${Date.now()}_${randomBytes(6).toString('hex')}`,
       type: opts.type,
       content: opts.content,
       speaker: opts.speaker,

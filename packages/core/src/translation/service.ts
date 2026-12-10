@@ -5,6 +5,7 @@
 // Translation — TranslationService
 // =============================================================================
 
+import { randomBytes } from 'crypto'
 import type {
   TranslationConfig,
   TranslationResult,
@@ -245,7 +246,7 @@ export class TranslationService {
     entries: GlossaryEntry[],
   ): Promise<Glossary> {
     const glossary: Glossary = {
-      id: `glossary_${Date.now()}_${Math.random().toString(36).slice(2, 8)}`,
+      id: `glossary_${Date.now()}_${randomBytes(6).toString('hex')}`,
       orgId,
       name,
       entries,

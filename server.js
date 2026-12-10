@@ -260,7 +260,7 @@ function auditEntry(text, source) {
       operatorName = source.operator.name || "unknown"
     }
   }
-    const id = "audit-" + Date.now() + "-" + Math.random().toString(36).slice(2, 8)
+  const id = "audit-" + Date.now() + "-" + crypto.randomBytes(6).toString("hex")
   const msg = {
     id, agentId: -2, name: "audit", text: `${text} by ${operatorName} (from ${ip})`,
     timestamp: Date.now(), isAudit: true

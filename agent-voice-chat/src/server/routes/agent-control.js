@@ -3,6 +3,7 @@
 
 const { PROVIDER_TYPES, DEFAULT_PAGE_SIZE, MAX_PAGE_SIZE } = require("../constants")
 const { Router } = require("express")
+const crypto = require("crypto")
 const { z } = require("zod")
 const { validate } = require("../middleware/validate")
 const { sanitizeMessage } = require("../middleware/sanitize")
@@ -59,7 +60,7 @@ module.exports = function createAgentControlRoutes(deps) {
       }
     }
 
-    const sessionId = Date.now().toString(36) + Math.random().toString(36).slice(2, 8)
+    const sessionId = Date.now().toString(36) + crypto.randomBytes(6).toString("hex")
     broadcastState()
 
     res.json({ status: "launching", sessionId, headless: !!headless })

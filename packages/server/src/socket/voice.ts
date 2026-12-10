@@ -10,6 +10,7 @@
 // =============================================================================
 
 import type { Socket, Namespace } from 'socket.io'
+import { randomBytes } from 'crypto'
 import { VOICE_ID_RE, elevenVoiceIds } from '../lib/eleven-state'
 
 export interface VoiceSocketLogger {
@@ -61,7 +62,7 @@ export function registerVoiceSocketHandler(
 
     // Emit the same audit log event as legacy so existing dashboards don't need changes.
     const auditMsg = {
-      id: `audit-${Date.now()}-${Math.random().toString(36).slice(2, 8)}`,
+      id: `audit-${Date.now()}-${randomBytes(6).toString('hex')}`,
       agentId: -2,
       name: 'audit',
       text: `voice change agent ${id}: ${prev} → ${v}  (from ${ip})`,
