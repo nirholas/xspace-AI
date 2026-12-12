@@ -1,7 +1,7 @@
 # ============================================================
 # Stage 1: Install dependencies
 # ============================================================
-FROM node:22-slim AS deps
+FROM node:26-slim AS deps
 
 WORKDIR /app
 
@@ -43,7 +43,7 @@ RUN pnpm prune --prod
 # ============================================================
 # Stage 3: Production runtime
 # ============================================================
-FROM node:22-slim AS runtime
+FROM node:26-slim AS runtime
 
 # Install Chromium dependencies for Puppeteer + dumb-init for signal handling
 RUN apt-get update && apt-get install -y --no-install-recommends \
