@@ -525,8 +525,8 @@ importers:
         specifier: ^4.8.4
         version: 4.8.4(bufferutil@4.1.0)(utf-8-validate@6.0.6)
       stripe:
-        specifier: ~22.1.1
-        version: 22.1.1(@types/node@20.19.43)
+        specifier: ~23.3.0
+        version: 23.3.0(@types/node@20.19.43)
       xspace-agent:
         specifier: workspace:*
         version: link:../core
@@ -2823,6 +2823,10 @@ packages:
     resolution: {integrity: sha512-ELhY3JEerIBbhgW+rh0/8glkZAaMqn1x3BAvp3yTULSEGozMK/5PT6WTdBgsdvJqwwmv7MAQNOydfYbvK1Vgfw==}
     engines: {node: 20 || >=22}
 
+  brace-expansion@5.1.4:
+    resolution: {integrity: sha512-67xbBmHsLUybwUsV3GakzDq/IcaE7bdwqj3BVasf47RkxthHS8jWUTDVydoODGiIUJbsgqDlII9SAIA83YlfHQ==}
+    engines: {node: 20 || >=22}
+
   braces@3.0.3:
     resolution: {integrity: sha512-yQbXgO/OSZVD2IsiLlro+7Hf6Q18EJrKSEsdoMzKePKXct3gvD8oLcOQdIzGupr5Fj+EDe8gO/lxc1BzfMpxvA==}
     engines: {node: '>=8'}
@@ -4674,6 +4678,10 @@ packages:
     resolution: {integrity: sha512-L3/cjhQ5E6lft0VCp/2mO3Ic74RnutKy3rz7iGwp/6w1hKcO262g2rbfacFyw6eBig5OdI0nu5PpuA0/WQs9Tw==}
     engines: {node: 20 || >=22}
 
+  minimatch@11.0.12:
+    resolution: {integrity: sha512-dGyog28vhmnAFXZovYZ1g2HRZoWBXiVSkNSttBGkPU/1u33JN7ZX/iY+xsXbrDcTkkFfeG9kLrJ89IuHZvoxRg==}
+    engines: {node: 20 || >=22}
+
   minimatch@3.1.5:
     resolution: {integrity: sha512-VgjWUsnnT6n+NUk6eZq77zeFdpW2LWDzP6zFGrCbHXiYNul5Dzqk2HHQ5uFH2DNW5Xbp8+jVzaeNt94ssEEl4w==}
 
@@ -5711,11 +5719,11 @@ packages:
     resolution: {integrity: sha512-1tB5mhVo7U+ETBKNf92xT4hrQa3pm0MZ0PQvuDnWgAAGHDsfp4lPSpiS6psrSiet87wyGPh9ft6wmhOMQ0hDiw==}
     engines: {node: '>=14.16'}
 
-  stripe@22.1.1:
-    resolution: {integrity: sha512-cmodIYP27tBkJ8G7DuGgWw0PFuemlFZbuF3Wwr1TrjFjUa3T7NIgCe6TVwX8BO2ynu+xtTuDGfHafNDCPt9lXA==}
-    engines: {node: '>=18'}
+  stripe@23.3.0:
+    resolution: {integrity: sha512-bRi5Ow6G0/d+S+lOhlLnpMUqg5j0ZmW/64/GO+Y37VuJghaRctpF0ypnUcC9WKlFczzyFOgZImZsEfR6PPXG6w==}
+    engines: {node: '>=20'}
     peerDependencies:
-      '@types/node': '>=18'
+      '@types/node': '>=20'
     peerDependenciesMeta:
       '@types/node':
         optional: true
@@ -7514,7 +7522,7 @@ snapshots:
       '@rushstack/terminal': 0.24.8(@types/node@26.6.6)
       '@rushstack/ts-command-line': 5.3.18(@types/node@26.6.6)
       diff: 8.0.4
-      minimatch: 11.0.10
+      minimatch: 11.0.12
       resolve: 1.22.14
       semver: 7.7.4
       source-map: 0.6.1
@@ -9060,6 +9068,11 @@ snapshots:
   brace-expansion@5.1.2:
     dependencies:
       balanced-match: 4.0.4
+
+  brace-expansion@5.1.4:
+    dependencies:
+      balanced-match: 4.0.4
+    optional: true
 
   braces@3.0.3:
     dependencies:
@@ -10998,6 +11011,12 @@ snapshots:
       '@isaacs/nonrecursive-glob-match': 1.1.0
       brace-expansion: 5.1.2
 
+  minimatch@11.0.12:
+    dependencies:
+      '@isaacs/nonrecursive-glob-match': 1.1.0
+      brace-expansion: 5.1.4
+    optional: true
+
   minimatch@3.1.5:
     dependencies:
       brace-expansion: 1.1.21
@@ -12158,7 +12177,7 @@ snapshots:
 
   strip-json-comments@5.0.3: {}
 
-  stripe@22.1.1(@types/node@20.19.43):
+  stripe@23.3.0(@types/node@20.19.43):
     optionalDependencies:
       '@types/node': 20.19.43
 
