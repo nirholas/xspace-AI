@@ -44,7 +44,7 @@
     "chalk": "^4.1.2",
     "commander": "^12.1.0",
     "handlebars": "^4.7.10",
-    "inquirer": "^9.3.8",
+    "inquirer": "^15.0.0",
     "ora": "^5.4.1"
   },
   "devDependencies": {
