@@ -18,9 +18,6 @@ updates:
       - "/agent-voice-chat"
       - "/agent-voice-chat/packages/core"
       - "/agent-voice-chat/packages/widget"
-      - "/packages/cli"
-      - "/packages/core"
-      - "/packages/widget"
       - "/xspace-agent"
     schedule:
       interval: "weekly"
