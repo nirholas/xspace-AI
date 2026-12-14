@@ -38,7 +38,7 @@
   "license": "UNLICENSED",
   "dependencies": {
     "@xspace/server": "workspace:*",
-    "chalk": "^4.1.2",
+    "chalk": "^6.0.1",
     "commander": "^12.1.0",
     "dotenv": "^18.0.10",
     "express": "^4.22.3",
