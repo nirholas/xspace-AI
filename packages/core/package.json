@@ -92,7 +92,7 @@
   "dependencies": {
     "@anthropic-ai/sdk": "^0.91.1",
     "@google-cloud/run": "^3.3.0",
-    "@google-cloud/secret-manager": "^6.3.0",
+    "@google-cloud/secret-manager": "^8.1.0",
     "@node-saml/passport-saml": "^5.1.1",
     "axios": "^1.21.0",
     "bcryptjs": "^2.4.3",
