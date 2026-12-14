@@ -42,7 +42,7 @@
     "commander": "^12.1.0",
     "dotenv": "^18.0.10",
     "express": "^4.22.3",
-    "inquirer": "^9.3.8",
+    "inquirer": "^15.0.0",
     "ora": "^5.4.1",
     "xspace-agent": "workspace:*",
     "zod": "^4.6.6"
