@@ -74,7 +74,7 @@ services:
 
   # Redis for cache, sessions, and real-time state
   redis:
-    image: redis:7-alpine
+    image: redis:8-alpine
     container_name: xspace-redis
     restart: unless-stopped
     ports:
