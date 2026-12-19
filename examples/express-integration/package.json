@@ -7,7 +7,7 @@
     "dev": "tsx watch index.ts"
   },
   "dependencies": {
-    "express": "^4.22.3",
+    "express": "^5.3.0",
     "xspace-agent": "workspace:*"
   },
   "devDependencies": {
