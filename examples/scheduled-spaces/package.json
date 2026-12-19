@@ -11,6 +11,6 @@
   },
   "devDependencies": {
     "@types/node-cron": "^3.0.11",
-    "tsx": "^4.23.15"
+    "tsx": "^4.23.16"
   }
 }
