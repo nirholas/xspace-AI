@@ -41,7 +41,7 @@
   "license": "UNLICENSED",
   "sideEffects": false,
   "dependencies": {
-    "@solana/web3.js": "^1.99.0",
+    "@solana/web3.js": "^3.2.1",
     "socket.io-client": "^4.8.4"
   },
   "devDependencies": {
