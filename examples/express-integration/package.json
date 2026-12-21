@@ -12,6 +12,6 @@
   },
   "devDependencies": {
     "@types/express": "^5.0.6",
-    "tsx": "^4.23.15"
+    "tsx": "^4.23.16"
   }
 }
