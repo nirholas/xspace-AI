@@ -95,7 +95,7 @@
     "@google-cloud/secret-manager": "^8.1.0",
     "@node-saml/passport-saml": "^5.1.1",
     "axios": "^1.22.0",
-    "bcryptjs": "^2.4.3",
+    "bcryptjs": "^3.0.3",
     "bullmq": "^6.7.15",
     "drizzle-orm": "^0.45.4",
     "form-data": "^4.0.7",
@@ -117,7 +117,7 @@
     "zod": "^4.6.6"
   },
   "devDependencies": {
-    "@types/bcryptjs": "^2.4.6",
+    "@types/bcryptjs": "^3.0.0",
     "@types/ioredis": "^5.0.0",
     "@types/jsonwebtoken": "^9.0.10",
     "@types/node": "^20.19.43",
